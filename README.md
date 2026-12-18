@@ -9,6 +9,15 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-menu.png" alt="Menu" width="49%">
+  <img src="docs/screenshots/03-race.png" alt="Race" width="49%">
+  <img src="docs/screenshots/04-machine-select.png" alt="Machine select" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
